@@ -5679,3 +5679,4 @@ Developer Information
 Developer Name: Nemala Amarenthiran / Nemala A
 Project: College AI Assistant
 Developed using: Python, FastAPI, FAISS, Sentence Transformers, Ollama and Gemma.
+she developed this ai assistant for college, she is a former student of this college, passed out in year 2025.

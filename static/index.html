@@ -351,7 +351,7 @@ body {
         </button>
 
         <div class="sidebar-note">
-            💡 Ask questions about our college in English, Tamil, or Tanglish.
+            💡 Ask questions about our college in English, Tamil.
         </div>
     </aside>
 
@@ -403,7 +403,7 @@ body {
 
                 <div class="messages" id="messages" aria-live="polite">
                     <div class="message bot">
-                        Vanakkam! Welcome to PTLEE College. 😊
+                        வணக்கம்! Welcome to PTLEE College. 😊
                         What would you like to know about our college?
                     </div>
                 </div>
@@ -465,13 +465,14 @@ async function askQuestion(question) {
     const loadingMessage = addMessage("Thinking... Please wait.", "bot");
 
     try {
-        const response = await fetch("/api/chat", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify({ question: question })
-        });
+    
+        const response = await fetch("https://upload-favor-modular-bali.trycloudflare.com/api/chat", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ question: question })
+    });
 
         const data = await response.json();
 

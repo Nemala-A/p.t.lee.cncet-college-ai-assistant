@@ -34,6 +34,15 @@ DATA_DIR.mkdir(parents=True, exist_ok=True)
 # ==============================
 
 app = FastAPI(title="College AI Assistant")
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 app.mount(
     "/static",
