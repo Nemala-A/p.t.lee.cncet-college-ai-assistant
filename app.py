@@ -1,15 +1,21 @@
 
 from pathlib import Path
 import os
+import asyncio
+import edge_tts
 
-from fastapi.responses import FileResponse
+from faster_whisper import WhisperModel
 
-
+import faiss
+import numpy as np
 import requests
-from fastapi import FastAPI, HTTPException
+
+from fastapi import FastAPI, HTTPException, UploadFile, File
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
+
+from sentence_transformers import SentenceTransformer
 
 
 
