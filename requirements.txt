@@ -2,3 +2,8 @@ fastapi
 uvicorn
 requests
 python-multipart
+sentence-transformers==3.4.1
+transformers==4.48.3
+huggingface-hub>=0.26.0,<1.0
+numpy<2
+faiss-cpu
